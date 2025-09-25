@@ -1,0 +1,28 @@
+/*ESTLOS PARA ENCABEZADOS*/
+header{
+    background-color: blueviolet;
+    padding: 20px;
+    text-align:center;
+    color:beige
+        }
+        /*ESTILOS PARA NAVEGACION*/
+    nav{
+        background-color:violet;
+        padding: 10PX;
+        margin: 0,15px;
+    }
+    nav{
+    background-color:rgb(255, 218, 7);
+    padding: 5px;
+    text-align: center;
+    font-family:'Courier New', Courier, monospace
+    }
+    nav a {
+        margin:10px;
+        text-decoration:none;
+        color::burlywood
+        }
+
+    h2{
+        color:blue;
+    }
